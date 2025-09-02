@@ -1,0 +1,22 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Mis Hobbies</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='css/style.css') }}">
+</head>
+<body>
+    <div class="inicio-container">
+        <h1 class="titulo-inicio"> Bienvenido a mis Hobbies </h1>
+        <p class="subtitulo">Haz clic en un hobby </p>
+
+        <div class="botones">
+            <a href="{{ url_for('fortnite') }}" class="btn fortnite">Fortnite</a>
+            <a href="{{ url_for('sports') }}" class="btn sports">Sports</a>
+            <a href="{{ url_for('lol') }}" class="btn lol">League of Legends</a>
+            <a href="{{ url_for('fc_mobile') }}" class="btn fcmobile">FC Mobile</a>
+        </div>
+    </div>
+</body>
+</html>
